@@ -1,0 +1,25 @@
+{
+  "name": "lost-and-found-system",
+  "version": "1.0.0",
+  "description": "Full-Stack Lost & Found Management System for College/University Environment",
+  "scripts": {
+    "dev:backend": "cmd /c \"set PATH=C:\\Program Files\\nodejs;%PATH% & cd backend & npm run dev\"",
+    "dev:frontend": "cmd /c \"set PATH=C:\\Program Files\\nodejs;%PATH% & cd frontend & npm run dev\"",
+    "tunnel": "cmd /c \"set PATH=C:\\Program Files\\nodejs;%PATH% & npx --yes localtunnel --port 3000\"",
+    "start:backend": "cmd /c \"set PATH=C:\\Program Files\\nodejs;%PATH% & cd backend & npm start\"",
+    "build:frontend": "cmd /c \"set PATH=C:\\Program Files\\nodejs;%PATH% & cd frontend & npm run build\"",
+    "install:backend": "cmd /c \"set PATH=C:\\Program Files\\nodejs;%PATH% & cd backend & npm install\"",
+    "install:frontend": "cmd /c \"set PATH=C:\\Program Files\\nodejs;%PATH% & cd frontend & npm install\"",
+    "install:all": "npm run install:backend && npm run install:frontend"
+  },
+  "keywords": [
+    "lost-and-found",
+    "react",
+    "express",
+    "mysql",
+    "university-project",
+    "full-stack"
+  ],
+  "author": "Computer Engineering Dept",
+  "license": "MIT"
+}

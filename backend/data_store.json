@@ -1,0 +1,140 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Aarav Sharma",
+      "email": "aarav.sharma@college.edu",
+      "phone": "+91 9876543210",
+      "password": "$2a$10$wN1rFv/F1z.h.m1rJ.14vO1.9S6N6LqfP9/w6N6LqfP9/w6N6LqfP",
+      "role": "user",
+      "created_at": "2026-08-10T04:30:00.000Z"
+    },
+    {
+      "id": 2,
+      "name": "Priya Patel",
+      "email": "priya.patel@college.edu",
+      "phone": "+91 9876543211",
+      "password": "$2a$10$wN1rFv/F1z.h.m1rJ.14vO1.9S6N6LqfP9/w6N6LqfP9/w6N6LqfP",
+      "role": "user",
+      "created_at": "2026-08-11T06:00:00.000Z"
+    },
+    {
+      "id": 3,
+      "name": "Rohan Verma",
+      "email": "rohan.verma@college.edu",
+      "phone": "+91 9876543212",
+      "password": "$2a$10$wN1rFv/F1z.h.m1rJ.14vO1.9S6N6LqfP9/w6N6LqfP9/w6N6LqfP",
+      "role": "user",
+      "created_at": "2026-08-12T03:45:00.000Z"
+    },
+    {
+      "id": 4,
+      "name": "Campus Administrator",
+      "email": "admin@college.edu",
+      "phone": "+91 9999900000",
+      "password": "$2a$10$8K1p/b9c7nJz5o5y5u5y5u5y5u5y5u5y5u5y5u5y5u5y5u5y5u5y5",
+      "role": "admin",
+      "created_at": "2026-08-01T02:30:00.000Z"
+    }
+  ],
+  "items": [
+    {
+      "id": 1,
+      "user_id": 1,
+      "type": "lost",
+      "item_name": "Blue Dell XPS 15 Laptop",
+      "category": "Electronics",
+      "description": "Dark grey/blue Dell XPS 15 laptop with stickers on the top cover including a GitHub and React sticker.",
+      "location": "Central Library 2nd Floor",
+      "date": "2026-08-10",
+      "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=600&auto=format&fit=crop&q=80",
+      "identifying_marks": "GitHub & React stickers on cover",
+      "contact_info": "Contact Aarav at 9876543210",
+      "status": "active",
+      "approval_status": "approved",
+      "created_at": "2026-08-10T05:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "user_id": 2,
+      "type": "found",
+      "item_name": "Black Leather Wallet",
+      "category": "Accessories",
+      "description": "Found a black genuine leather mens wallet containing a student identity card and some cash.",
+      "location": "Student Union Cafeteria",
+      "date": "2026-08-11",
+      "image": "https://images.unsplash.com/photo-1627123424574-724758594e93?w=600&auto=format&fit=crop&q=80",
+      "identifying_marks": "Initial initials R.V. written inside card slot",
+      "contact_info": "Handed over to Cafeteria Desk / Call Priya",
+      "status": "active",
+      "approval_status": "approved",
+      "created_at": "2026-08-11T06:30:00.000Z"
+    },
+    {
+      "id": 4,
+      "user_id": 1,
+      "type": "found",
+      "item_name": "Samsung Black Smartphone",
+      "category": "Electronics",
+      "description": "Found a black Samsung mobile phone resting on row 4 seat near auditorium stage.",
+      "location": "Main Auditorium Hall B",
+      "date": "2026-08-12",
+      "image": "https://images.unsplash.com/photo-1580910051074-3eb694886505?w=600&auto=format&fit=crop&q=80",
+      "identifying_marks": "Transparent silicone case",
+      "contact_info": "Contact Campus Security Desk",
+      "status": "active",
+      "approval_status": "approved",
+      "created_at": "2026-08-12T10:30:00.000Z"
+    },
+    {
+      "id": 5,
+      "user_id": 2,
+      "type": "lost",
+      "item_name": "Engineering Mathematics Vol 2 Textbook",
+      "category": "Books",
+      "description": "Hardcover textbook by H.K. Dass with handwritten study notes in blue ink on chapter 3.",
+      "location": "Science Block Lab 102",
+      "date": "2026-08-09",
+      "image": "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?w=600&auto=format&fit=crop&q=80",
+      "identifying_marks": "Name written on 1st page",
+      "contact_info": "Priya Patel",
+      "status": "resolved",
+      "approval_status": "approved",
+      "created_at": "2026-08-09T03:30:00.000Z"
+    },
+    {
+      "id": 6,
+      "user_id": 3,
+      "type": "found",
+      "item_name": "Keyring with 3 Brass Keys & Blue Fob",
+      "category": "Keys",
+      "description": "Set of 3 door keys attached to a blue rubber keyring fob labeled Room 204.",
+      "location": "Sports Complex Basketball Court",
+      "date": "2026-08-13",
+      "image": "https://images.unsplash.com/photo-1584820927498-cfe5211fd8bf?w=600&auto=format&fit=crop&q=80",
+      "identifying_marks": "Blue rubber fob with number 204",
+      "contact_info": "Sports Office Desk",
+      "status": "active",
+      "approval_status": "approved",
+      "created_at": "2026-08-13T05:30:00.000Z"
+    },
+    {
+      "id": 7,
+      "user_id": 1,
+      "type": "lost",
+      "item_name": "Sony Wireless Headphones (Black)",
+      "category": "Electronics",
+      "description": "Over-ear Sony WH-1000XM4 wireless noise cancelling headphones in black hard case.",
+      "location": "Library 1st Floor Study Pod",
+      "date": "2026-08-13",
+      "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600&auto=format&fit=crop&q=80",
+      "identifying_marks": "Scratch on left ear cup",
+      "contact_info": "Aarav - 9876543210",
+      "status": "active",
+      "approval_status": "approved",
+      "created_at": "2026-08-13T07:00:00.000Z"
+    }
+  ],
+  "nextUserId": 5,
+  "nextItemId": 8
+}
